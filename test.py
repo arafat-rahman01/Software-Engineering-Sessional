@@ -1,10 +1,11 @@
-def is_even(n):
-    return n%2==0
-test_case = [(4,True),(7,False),(0,True),(-2,True),(-5,False)]
+def add(a,b):
+    return a+b
 
-print("Input Expected Actual Result")
+def square(n):
+    return n*n
 
-for val,expected in test_case:
-        actual = is_even(val)
-        result = "PASS" if actual == expected else "FAIL"
-        print(f"{val:<6} {str(expected):<9} {str(actual):7} {result} ")
+assert add(2,3)==5
+assert add(-1,1)==0
+assert square(4)==16
+assert square(-3)==9
+print("All assert tests passed")
